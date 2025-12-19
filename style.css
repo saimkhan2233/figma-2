@@ -1,0 +1,261 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+
+:root {
+    --color-primary: #007bff;
+    --color-secondary: #28a745; /* Used for CTA button */
+    --color-dark: #343a40;
+    --color-light: #f8f9fa;
+    --color-text: #495057;
+    --color-white: #ffffff;
+    --spacing-large: 4rem;
+    --spacing-medium: 2rem;
+    --spacing-small: 1rem;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-light);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-primary);
+}
+
+h1, h2, h3 {
+    color: var(--color-dark);
+    margin-bottom: var(--spacing-small);
+    font-weight: 700;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-large);
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    text-transform: uppercase;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: 2px solid var(--color-primary);
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    border: 2px solid var(--color-secondary);
+}
+
+.btn-secondary:hover {
+    background-color: #1e7e34;
+}
+
+.navbar {
+    background-color: var(--color-white);
+    padding: var(--spacing-small) 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-dark);
+}
+
+.navbar nav a {
+    margin-left: var(--spacing-medium);
+    color: var(--color-text);
+    font-weight: 500;
+}
+
+.navbar nav a:hover {
+    color: var(--color-primary);
+}
+
+.hero {
+    padding: var(--spacing-large) 0;
+    background: linear-gradient(135deg, var(--color-white) 0%, var(--color-light) 100%);
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-large);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: var(--spacing-small);
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-medium);
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image .responsive-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.asset-note {
+    font-size: 0.8rem;
+    color: #999;
+    margin-top: 5px;
+}
+
+.features {
+    padding: var(--spacing-large) 0;
+    background-color: var(--color-white);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-medium);
+}
+
+.feature-card {
+    background-color: var(--color-light);
+    padding: var(--spacing-medium);
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 5px solid var(--color-primary);
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.feature-card .icon {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.feature-card h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.testimonial {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: var(--spacing-large) 0;
+    text-align: center;
+}
+
+.testimonial .quote {
+    font-size: 1.5rem;
+    font-style: italic;
+    max-width: 800px;
+    margin: 0 auto var(--spacing-small);
+}
+
+.testimonial .author {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.cta {
+    padding: var(--spacing-large) 0;
+    text-align: center;
+    background-color: var(--color-light);
+}
+
+.cta h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.cta p {
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-medium);
+}
+.footer {
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    padding: var(--spacing-small) 0;
+    text-align: center;
+}
+
+
+@media (max-width: 768px) {
+    .navbar .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar nav a {
+        margin: 0 0.5rem;
+        display: inline-block;
+    }
+
+    .hero .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-image {
+        margin-top: var(--spacing-medium);
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+}
